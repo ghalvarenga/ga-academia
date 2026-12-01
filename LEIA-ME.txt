@@ -1,0 +1,24 @@
+GA ACADEMIA — SITE
+
+Estrutura:
+- index.html
+- css/style.css
+- js/script.js
+- assets/academia-fundo.png
+- assets/equipamentos.png
+- assets/logo-ga-original.png
+- assets/referencia-mockup-site.png
+
+Como visualizar:
+1. Extraia a pasta/arquivo ZIP.
+2. Abra index.html no navegador.
+
+WhatsApp:
+No início de js/script.js, preencha WHATSAPP_NUMBER com o número oficial da academia,
+incluindo código do país e DDD, somente números (ex.: 5511999999999).
+
+Observações:
+- O site é responsivo para desktop, tablet e celular.
+- A tipografia Montserrat é carregada do Google Fonts; requer internet.
+- Os textos institucionais são sugestões editáveis. Ajuste endereço, horários,
+  modalidades e redes sociais com os dados reais da academia.
